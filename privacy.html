@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Политика конфиденциальности — Assistant Bot</title>
+<meta name="description" content="Как Assistant Bot использует данные Google-аккаунта владельца.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<nav><a href="index.html">Главная</a> · <a href="privacy.html">Политика конфиденциальности</a></nav>
+<h1>Политика конфиденциальности</h1>
+<p class="muted">Assistant Bot · действует с 30 ноября 2026 г.</p>
+
+<p>Assistant Bot (далее — «бот») — личный ИИ-ассистент в Telegram, которым пользуются только владелец Google-аккаунта и лица из закрытого списка, утверждённого владельцем. Эта политика объясняет, какие данные бот получает, зачем и как они защищены.</p>
+
+<h2>1. Какие данные бот получает</h2>
+<ul>
+  <li><b>Данные Google Диска:</b> названия, папки, даты изменения и содержимое файлов (таблицы, документы, PDF), к которым у владельца есть доступ. Доступ — только на чтение (<code>drive.readonly</code>), а также создание собственных файлов бота (<code>drive.file</code>).</li>
+  <li><b>Google Таблицы:</b> чтение и изменение таблиц (<code>spreadsheets</code>). Изменения вносятся только по явной команде владельца и после подтверждения.</li>
+  <li><b>Адрес электронной почты</b> Google-аккаунта — чтобы показать, какой аккаунт подключён.</li>
+  <li><b>Сообщения в Telegram</b>, которые пользователи отправляют боту, включая файлы и голосовые сообщения.</li>
+</ul>
+
+<h2>2. Зачем используются данные</h2>
+<p>Только для одного: чтобы отвечать на вопросы пользователей бота — находить нужные файлы, читать и считать данные, готовить ответы и отчёты. Данные не используются для рекламы, не продаются, не передаются третьим лицам для их собственных целей и не используются для обучения моделей искусственного интеллекта.</p>
+
+<h2>3. Кому передаются данные</h2>
+<p>Чтобы сформировать ответ, фрагменты нужных файлов и текст вопроса передаются поставщику языковых моделей (через агрегатор RouterAI), который обрабатывает их только для формирования ответа. Голосовые сообщения передаются на распознавание речи тем же способом. Иным лицам данные не передаются, за исключением случаев, прямо предусмотренных законом.</p>
+
+<h2>4. Хранение и защита</h2>
+<ul>
+  <li>Бот работает на выделенном сервере владельца. Ключи доступа к Google хранятся там же в файлах, доступ к которым есть только у бота; сервер доступен для управления только по SSH-ключу.</li>
+  <li>Для быстрого поиска бот хранит каталог файлов: названия, папки, заголовки таблиц и начало текста документов. Копии открытых файлов хранятся временно и обновляются при изменении оригинала.</li>
+  <li>История диалога хранится, чтобы бот понимал контекст, и может быть очищена пользователем командой «Новый диалог».</li>
+</ul>
+
+<h2>5. Как отозвать доступ и удалить данные</h2>
+<p>Владелец может в любой момент отозвать доступ бота к Google-аккаунту на странице <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>. Чтобы удалить каталог, копии файлов и историю, напишите на <a href="mailto:kirduenin@gmail.com">kirduenin@gmail.com</a> — данные будут удалены в течение 7 дней.</p>
+
+<h2>6. Соответствие правилам Google</h2>
+<p>Использование и передача информации, полученной через API Google, соответствуют <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, включая требования об ограниченном использовании (Limited Use).</p>
+
+<h2>7. Изменения и контакты</h2>
+<p>Если политика изменится, новая редакция будет опубликована на этой странице с новой датой. Вопросы — <a href="mailto:kirduenin@gmail.com">kirduenin@gmail.com</a>.</p>
+
+<hr>
+<h2 lang="en">Privacy Policy (English summary)</h2>
+<div lang="en">
+<p>Assistant Bot is a private Telegram assistant used only by the owner of the connected Google account and people on an allow-list approved by the owner.</p>
+<p><b>Data accessed:</b> metadata and contents of Google Drive files the owner can access (read-only, <code>drive.readonly</code>; plus files the bot creates itself, <code>drive.file</code>); Google Sheets read and write access (<code>spreadsheets</code>), where changes are made only on the owner's explicit command after confirmation; the account email address; and messages sent to the bot in Telegram.</p>
+<p><b>Use:</b> solely to answer the users' questions — finding files, reading and calculating data, preparing answers and reports. Data is not used for advertising, is not sold, is not transferred to third parties for their own purposes, and is not used to train AI models.</p>
+<p><b>Sharing:</b> to produce an answer, relevant excerpts and the question are sent to a large-language-model provider (via the RouterAI aggregator), which processes them only to generate the response. Voice messages are sent for speech recognition in the same way. No other sharing, except where required by law.</p>
+<p><b>Storage:</b> on the owner's dedicated server; a search catalog (file names, folders, spreadsheet headers, beginning of document text) and temporary copies of opened files are kept and refreshed when the original changes.</p>
+<p><b>Revocation and deletion:</b> revoke access at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>; email <a href="mailto:kirduenin@gmail.com">kirduenin@gmail.com</a> to delete stored data within 7 days.</p>
+<p>Assistant Bot's use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+</div>
+</main>
+</body>
+</html>
